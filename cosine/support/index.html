@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosine Audio Support</title>
+<meta name="description" content="Help, system requirements and how to reach the developer for Cosine Audio and Cosine Remote.">
+<style>
+:root { --bg: #fbfaf7; --fg: #1d1c1a; --muted: #5d5a54; --rule: #e2ded6; --accent: #2f5d8a; --panel: #f2efe8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #161615; --fg: #ebe8e2; --muted: #a8a399; --rule: #33312d; --accent: #8db6dd; --panel: #1f1e1c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+h2 { font-size: 1.25rem; margin: 2.5rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .25rem; }
+p, li { margin: .5rem 0; }
+ul { padding-left: 1.25rem; }
+a { color: var(--accent); }
+.meta { color: var(--muted); margin: 0 0 2rem; }
+.contact { background: var(--panel); border-radius: 10px; padding: 1rem 1.25rem; }
+nav a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../privacy/">Privacy policy</a></nav>
+<h1>Cosine Audio Support</h1>
+<p class="meta">Cosine Audio is a free music player for macOS, Windows and Linux, built for bit-perfect, low-latency playback. Cosine Remote is its companion app for iPhone, iPad and Android.</p>
+
+<div class="contact">
+<h2 style="border:0;margin-top:0;padding-top:0">Get help</h2>
+<p>In Cosine Audio, open <strong>Settings → Send Feedback</strong>. You can attach the log or a crash report if you want to; nothing is sent until you press Send.</p>
+<p>Or email <a href="mailto:support@axioml.org">support@axioml.org</a>. Please mention your Cosine version (shown in About Cosine Audio) and your operating system; the in-app form adds both for you.</p>
+</div>
+
+<h2>System requirements</h2>
+<ul>
+<li><strong>Mac:</strong> macOS 14 Sonoma or later, on Apple silicon or Intel. Download the version that matches your Mac.</li>
+<li><strong>Windows:</strong> Windows 10 or Windows 11, on x64 or Arm. Playing desktop audio through Cosine needs Windows 10 version 2004 or later.</li>
+<li><strong>Linux:</strong> 64-bit Linux (such as Ubuntu 26.04 or Fedora 44) on x86_64 with X11 or XWayland, ALSA or PipeWire, and a Secret Service keyring for saved credentials.</li>
+<li><strong>Cosine Remote:</strong> iOS or iPadOS 17 or later, or Android 7.0 or later. It needs Cosine Audio running on a computer on the same network.</li>
+</ul>
+
+<h2>Common questions</h2>
+
+<h3>How do I install the Mac download?</h3>
+<p>Open the DMG and drag Cosine Audio to Applications. The DMG also holds the TimbreScope Audio Unit plug-ins for other music apps. To use them, copy the <code>.component</code> files to the Components folder in your user Library (Library → Audio → Plug-Ins → Components), then restart the app that hosts them.</p>
+
+<h3>Why does Cosine ask for permissions?</h3>
+<ul>
+<li><strong>Microphone:</strong> only for playing desktop audio through Cosine (loopback) and for room measurements.</li>
+<li><strong>Local network:</strong> to find and play to speakers and TVs, connect to HQPlayer and pair Cosine Remote.</li>
+<li><strong>Motion:</strong> to use head tracking from headphones such as AirPods for spatial audio.</li>
+</ul>
+<p>Each feature works without the others, so you can decline any permission you don't need.</p>
+
+<h3>How do I pair Cosine Remote?</h3>
+<p>In Cosine Audio, open <strong>Settings → Accounts &amp; Network</strong> and turn on <strong>Enable Cosine Remote</strong>. Then choose <strong>Pairing and devices → Manage…</strong> and <strong>Pair new device</strong>. Cosine shows a code. Open Cosine Remote on your phone and scan it. The phone and the computer must be on the same network.</p>
+
+<h3>Cosine can't find my speaker or TV</h3>
+<p>Make sure both are on the same network and that Cosine has local network access (on macOS 15 or later: System Settings → Privacy &amp; Security → Local Network). Networks that isolate devices from each other, such as many guest networks, block discovery.</p>
+
+<h3>Does Cosine collect my data?</h3>
+<p>No. There are no accounts, ads, analytics or tracking. The <a href="../privacy/">privacy policy</a> lists what each online feature sends and how operating-system crash reports work.</p>
+</main>
+</body>
+</html>

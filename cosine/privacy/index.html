@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosine Audio Privacy Policy</title>
+<meta name="description" content="What Cosine Audio and Cosine Remote keep on your device, and what each online feature sends.">
+<style>
+:root { --bg: #fbfaf7; --fg: #1d1c1a; --muted: #5d5a54; --rule: #e2ded6; --accent: #2f5d8a; --panel: #f2efe8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #161615; --fg: #ebe8e2; --muted: #a8a399; --rule: #33312d; --accent: #8db6dd; --panel: #1f1e1c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+h2 { font-size: 1.25rem; margin: 2.5rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .25rem; }
+p, li { margin: .5rem 0; }
+ul { padding-left: 1.25rem; }
+a { color: var(--accent); }
+.meta { color: var(--muted); margin: 0 0 2rem; }
+.summary { background: var(--panel); border-radius: 10px; padding: 1rem 1.25rem; }
+.summary li { margin: .35rem 0; }
+.table { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .6rem; border-bottom: 1px solid var(--rule); }
+th { color: var(--muted); font-weight: 600; }
+td:first-child { white-space: nowrap; font-weight: 600; }
+nav a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../support/">Support</a></nav>
+<h1>Cosine Audio Privacy Policy</h1>
+<p class="meta">Effective 14 December 2026. Applies to Cosine Audio for macOS, Windows and Linux, and to the Cosine Remote app for iPhone, iPad and Android.</p>
+
+<div class="summary">
+<ul>
+<li>Cosine Audio has no accounts, ads, analytics or tracking.</li>
+<li>Your library, settings, listening history and ratings stay on your computer.</li>
+<li>Online features send only what that feature needs, and only to the service named below.</li>
+<li>The developer receives information directly from Cosine only when you send feedback, plus crash diagnostics if your operating system sends crash reports.</li>
+<li>Nothing is sold or shared for advertising.</li>
+</ul>
+</div>
+
+<h2>Who is responsible</h2>
+<p>Cosine Audio is free software made by Henrik Nordberg, an individual developer ("I" below). For questions about this policy, email <a href="mailto:support@axioml.org">support@axioml.org</a> or use <strong>Settings → Send Feedback</strong> (see the <a href="../support/">support page</a>).</p>
+
+<h2>What stays on your device</h2>
+<ul>
+<li>Your music library database, including play counts, listening history, ratings, favorites, playlists, lyrics and info caches, podcast subscriptions and radio favorites.</li>
+<li>Settings, in a file under your user folder (Application Support on macOS, AppData on Windows, XDG config and data folders on Linux).</li>
+<li>Passwords, tokens and keys for services you connect, such as Qobuz, Last.fm, ListenBrainz, Discogs, AcoustID and setlist.fm. Cosine keeps them in the macOS Keychain, the Windows Credential Manager or the Linux Secret Service keyring.</li>
+<li>A log file and local crash reports.</li>
+</ul>
+<p>Cosine does not send any of this anywhere except as described below.</p>
+
+<h2>Online features and what they send</h2>
+<p>Every request to a service on the internet reveals your IP address to that service, and identifies the app as "CosineAudio" with its version number. Each service handles that information under its own privacy policy. The table below shows when each service is contacted and what is sent.</p>
+<div class="table">
+<table>
+<thead><tr><th>Service</th><th>When</th><th>What is sent</th></tr></thead>
+<tbody>
+<tr><td>MusicBrainz, Cover Art Archive, Wikimedia Commons</td><td>When you turn on online album identification (the welcome wizard suggests it), or look up an album, artist or CD yourself</td><td>Album titles, artist names, track lengths and counts, CD table of contents, MusicBrainz IDs and your search terms; release IDs for cover art; image file names for artist photos</td></tr>
+<tr><td>Wikipedia, Wikidata</td><td>When you load album or artist information, once or automatically if you choose</td><td>Album, artist and work titles</td></tr>
+<tr><td>LRCLIB</td><td>When you show lyrics for a track that has none stored, or when the Now Playing display shows lyrics. Quiet mode turns it off.</td><td>Artist, track title, album and duration</td></tr>
+<tr><td>AcoustID</td><td>When you identify files in the tag editor, or match releases with your own AcoustID key</td><td>An audio fingerprint of the first two minutes of each selected track, and its duration</td></tr>
+<tr><td>Discogs</td><td>When you search Discogs with your own token, or open a Discogs release</td><td>Search terms (artist, title, format, year, barcode, catalogue number, label), release IDs and your token</td></tr>
+<tr><td>setlist.fm, Internet Archive</td><td>When you open the concert lookup window, which also queries MusicBrainz and Discogs when the Release Match source choice includes them</td><td>Artist, date, venue, city and search terms; setlist.fm also receives your own API key</td></tr>
+<tr><td>ListenBrainz (similar music)</td><td>When you turn on similarity suggestions</td><td>Artist or recording IDs</td></tr>
+<tr><td>Last.fm, ListenBrainz (scrobbling)</td><td>When you connect your account</td><td>What you play: artist, track, album, track number, IDs, time played and "now playing" updates, with your session key or token</td></tr>
+<tr><td>Qobuz</td><td>When you sign in to Qobuz</td><td>Your Qobuz sign-in, catalog searches, the albums and playlists you open, the tracks you stream, and changes you make to Qobuz favorites</td></tr>
+<tr><td>Radio Browser, Apple podcast search, stations and podcast feeds</td><td>When you search for stations or podcasts, subscribe to a feed or play a stream</td><td>Your search text; feed and stream requests go to the station or podcast host</td></tr>
+<tr><td>GitHub (AutoEQ headphone profiles)</td><td>When you choose an AutoEQ headphone profile</td><td>The file name of the chosen profile</td></tr>
+<tr><td>AccurateRip, CUETools database</td><td>When you rip a CD with verification on (AccurateRip is on by default for rips)</td><td>Identifiers calculated from the disc's table of contents</td></tr>
+</tbody>
+</table>
+</div>
+<p>Cosine also opens web pages in your browser when you click a link (for example a MusicBrainz, Discogs or Wikipedia page). What happens there is up to that website.</p>
+
+<h2>Feedback you choose to send</h2>
+<p>Settings → Send Feedback, or Report Issue after a crash, opens a form. Nothing is sent until you press Send. Before sending, your browser opens a page on axioml.org that confirms a person is sending the report. When you press Send, the report goes to me through a Cloudflare Workers service and contains:</p>
+<ul>
+<li>your message and subject, and your name and email address if you enter them (both optional, used only to reply);</li>
+<li>a system summary shown in the form, which you can edit: operating system, processor, memory, app version, library size, audio output device and settings;</li>
+<li>the end of the log file, only if you tick that box. Logs can contain file paths and music titles;</li>
+<li>the latest crash report, only if you tick that box. Crash reports contain program stacks, module paths and diagnostic data.</li>
+</ul>
+<p>I use feedback only to answer you and to fix problems, keep it only as long as that takes, and never share it.</p>
+
+<h2>Crash reports</h2>
+<p>Cosine saves a local crash report on your computer so you can review it or attach it to feedback. Unhandled crashes are also passed to your operating system's crash reporter (such as Windows Error Reporting on Windows or Crash Reporter on Apple platforms). Depending on your system diagnostic settings, Microsoft or Apple may collect crash data and make symbolicated crash reports available to me to fix bugs.</p>
+
+<h2>Your local network</h2>
+<p>These features talk only to devices on your own network:</p>
+<ul>
+<li>Finding UPnP and DLNA media servers. This is on by default and uses standard local discovery messages.</li>
+<li>Playing to Google Cast and AirPlay devices, connecting to HQPlayer, the Now Playing web page and Cosine Remote. All are off until you use them.</li>
+<li>Acting as a UPnP renderer, off by default. When it is on, a device on your network can ask Cosine to play an internet stream, which Cosine then fetches.</li>
+</ul>
+
+<h2>Cosine Remote (iPhone, iPad and Android)</h2>
+<p>Cosine Remote connects only to Cosine Audio on your own computer, over an encrypted local-network connection. It uses the camera only to scan the pairing code that Cosine Audio shows. Pairing keys stay on the phone in the iOS Keychain or the Android Keystore. The app has no analytics and connects to no other servers.</p>
+
+<h2>Children</h2>
+<p>Cosine is not directed at children and does not knowingly collect information from anyone.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will appear on this page with a new effective date.</p>
+</main>
+</body>
+</html>
