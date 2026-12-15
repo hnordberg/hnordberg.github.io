@@ -9,6 +9,7 @@ import { mathContent } from './mathContent';
 
 const ProjectsPage = () => {
   const articles = [
+    { id: 'cosine-audio', title: 'Cosine Audio' },
     { id: 'jgi-genome-portal', title: 'JGI Genome Portal' },
     { id: 'elviz-metagenome-visualization', title: 'Elviz: Metagenome Visualization' },
     {
@@ -110,6 +111,14 @@ const ProjectsPage = () => {
       />
       <Contents articles={articles} />
       <section className="card-grid">
+
+        <div className="card" id="cosine-audio">
+          <div className="card-title"><a href="/cosine/">Cosine Audio</a></div>
+          <div className="card-text">
+            A free desktop music player with bit-perfect playback, audio analysis, library management,
+            disc ripping, and optional DSP for Windows, macOS, and Linux.
+          </div>
+        </div>
 
         <div className="card" id="jgi-genome-portal">
           <div className="card-title">JGI Genome Portal</div>

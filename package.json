@@ -5,7 +5,9 @@
   "scripts": {
     "comment: postinstall": "node scripts/copy-mathjax.mjs",
     "mathjax:copy": "node scripts/copy-mathjax.mjs",
+    "predev": "node scripts/build-cosine-lightbox.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/build-cosine-lightbox.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
