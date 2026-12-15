@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cosine Audio is a free desktop music player with bit-perfect playback, audio analysis, library management, disc ripping, and optional DSP.">
+  <title>Cosine Audio</title>
+  <link rel="icon" href="cosine.ico">
+  <link rel="stylesheet" href="cosine.css">
+  <link rel="stylesheet" href="lightbox.generated.css">
+  <script defer src="lightbox.generated.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead" id="download">
+      <div class="brand">
+        <img src="cosine.ico" alt="" width="48" height="48">
+        <h1>Cosine Audio</h1>
+      </div>
+      <p class="tagline">A fast, feature-rich, and free desktop music player for your own collection and hi-fi setup.</p>
+
+      <section class="download-section" aria-label="Downloads">
+        <!-- At release, run scripts/set-cosine-downloads.mjs with the public cosine-vX.Y.Z tag. -->
+        <ul class="downloads">
+          <li data-platform="windows">
+            <div class="platform" data-installer>
+              <strong>Windows</strong>
+              <span>x64 &middot; EXE installer</span>
+            </div>
+          </li>
+          <li data-platform="macos">
+            <div class="platform" data-installer>
+              <strong>macOS</strong>
+              <span>Apple Silicon &middot; DMG</span>
+            </div>
+          </li>
+          <li data-platform="linux">
+            <div class="platform" data-installer>
+              <strong>Linux</strong>
+              <span>Ubuntu 26.04 x86-64 &middot; DEB</span>
+            </div>
+          </li>
+        </ul>
+        <p class="release-status" data-release-status>Installers will appear here once the first public release is available.</p>
+      </section>
+    </header>
+
+    <section class="overview" aria-labelledby="overview">
+      <h2 id="overview">Overview</h2>
+      <nav aria-label="Feature sections">
+        <ul class="jump-links">
+          <li><a href="#audiophiles"><strong>Audiophiles</strong><span>Playback, Quiet Mode and original audio quality</span></a></li>
+          <li><a href="#explorers"><strong>Explorers</strong><span>Discover, match and maintain your collection</span></a></li>
+          <li><a href="#technical-listeners"><strong>Technical Listeners</strong><span>EQ, HQPlayer, detailed analysis and disc ripping</span></a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section class="audience" id="audiophiles" aria-labelledby="audiophiles-title">
+      <h2 id="audiophiles-title">Audiophiles</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Bit-perfect playback and Signal Path</h3>
+          <p>Send audio unchanged to a compatible output. Open Signal Path to see the source format, any processing, and the output format Cosine negotiated with the driver.</p>
+        </div>
+        <div class="feature">
+          <h3>Quiet Mode</h3>
+          <p>Hold background work and switch to a compact player during local playback. Enable RAM preload separately to play loaded tracks from memory.</p>
+        </div>
+        <div class="feature">
+          <h3>Original Quality</h3>
+          <p>See whether a file shows signs of upsampling, bit padding, or previous lossy encoding. Check dynamic range and clipping, then open <a href="#audio-analysis">Audio&nbsp;Analysis</a> to see the evidence.</p>
+        </div>
+        <div class="feature">
+          <h3>Compare masters by ear</h3>
+          <p>Align two versions of a recording, match loudness, and switch at the same passage. Use a blind A/B/X test to see whether you can reliably tell them apart.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience" id="explorers" aria-labelledby="explorers-title">
+      <h2 id="explorers-title">Explorers</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Focus and advanced filters</h3>
+          <p>Find the live jazz records from the 1970s you haven’t played lately. Combine filters for credits, format, release date, and listening history, then save the results as a smart playlist.</p>
+        </div>
+        <div class="feature">
+          <h3>Match and compare releases</h3>
+          <p>Match albums to MusicBrainz or Discogs. Review the track listing and release details, then compare known editions side by side and flag your preferred copy.</p>
+        </div>
+        <div class="feature">
+          <h3>Artists, credits and works</h3>
+          <p>Follow a performer, composer, or engineer from an album credit to other recordings. Browse classical music by work, with movements grouped and performances available for comparison.</p>
+        </div>
+        <div class="feature">
+          <h3>Library Health</h3>
+          <p>Find missing artwork, inconsistent tags, unreadable files, and albums that need match review. Preview supported repairs, and back up your playlists, favorites, and listening history.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience" id="technical-listeners" aria-labelledby="technical-listeners-title">
+      <h2 id="technical-listeners-title">Technical Listeners</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Live EQ and VST3 plugins</h3>
+          <p>Shape the sound with unlimited parametric EQ bands, adjust each ear separately, and hear edits during playback. Add convolution or third-party VST3 plugins and save a chain for each output device.</p>
+        </div>
+        <div class="feature">
+          <h3>HQPlayer control</h3>
+          <p>See your active filter, shaper or modulator, and output rate. Get plain-language explanations of the settings, change them from Cosine, and compare saved HQPlayer presets in the Listening Lab.</p>
+        </div>
+        <div class="feature" id="audio-analysis">
+          <h3>Audio Analysis</h3>
+          <p>Inspect bit activity, spectrum, spectrogram, true peaks, and stereo phase. Overlay a second master’s spectrum or export the analysis, and use A/B/X to compare two DSP setups by ear.</p>
+        </div>
+        <div class="feature">
+          <h3>Rip, identify and verify</h3>
+          <p>Securely rip audio CDs, look up release candidates online, and review the extraction log and available checksum results. Extract audio from supported SACD images, DVD-Audio, and Blu-ray sources.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">In the app</h2>
+      <figure>
+        <a href="screenshots/library-grid.png" aria-label="Enlarge Album grid screenshot">
+          <img src="screenshots/library-grid.png" alt="An album grid with cover art and format badges." width="1100" height="850" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Album grid</h3>
+          <p>Browse your collection by cover art and see sample rate, bit depth, and lossy formats at a glance.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="screenshots/focus-search.png" aria-label="Enlarge Focus search screenshot">
+          <img src="screenshots/focus-search.png" alt="Focus filters above a grid of matching albums." width="1600" height="980" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Focus search</h3>
+          <p>Combine filters such as genre, release date, format, and performer to narrow your library.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="screenshots/signal-path-bit-perfect.png" aria-label="Enlarge Bit-perfect Signal Path screenshot">
+          <img src="screenshots/signal-path-bit-perfect.png" alt="Signal Path showing bit-perfect output and no active effects." width="485" height="644" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Bit-perfect Signal Path</h3>
+          <p>Follow the source format through to the DAC input and confirm which processing stages are bypassed.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="screenshots/signal-path-processing-on.png" aria-label="Enlarge Signal Path with processing screenshot">
+          <img src="screenshots/signal-path-processing-on.png" alt="Signal Path showing an active EQ and crossfeed." width="480" height="991" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Signal Path with processing</h3>
+          <p>See the active effects in order and check the format Cosine sends to the output device.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="screenshots/eq.png" aria-label="Enlarge Parametric EQ screenshot">
+          <img src="screenshots/eq.png" alt="An equalizer graph with several filter curves and a list of bands." width="2255" height="1264" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Parametric EQ</h3>
+          <p>Adjust individual EQ bands while music plays and see how the filters combine across the frequency range.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="screenshots/audio-analysis.png" aria-label="Enlarge Audio Analysis screenshot">
+          <img src="screenshots/audio-analysis.png" alt="The Audio Analysis spectrum view with track diagnostics." width="1727" height="1262" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Audio Analysis</h3>
+          <p>Inspect a track’s spectrum alongside measurements for loudness, true peaks, clipping, and source quality.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="screenshots/timbrescope.png" aria-label="Enlarge TimbreScope screenshot">
+          <img src="screenshots/timbrescope.png" alt="TimbreScope showing a 3D spectral view, VU meters, and a frequency spectrum." width="2234" height="1595" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>TimbreScope</h3>
+          <p>Watch the signal in real time with a 3D spectrum, frequency plots, and level meters.</p>
+        </figcaption>
+      </figure>
+      <p class="gallery-note">Screenshots use a demonstration library with fictional albums.</p>
+    </section>
+
+    <footer class="footer">
+      <p>Feature availability varies by platform.</p>
+      <nav aria-label="Page and site links">
+        <a href="#download">Downloads</a>
+        <a href="support/">Support</a>
+        <a href="privacy/">Privacy</a>
+        <a href="/projects#cosine-audio">Henrik Nordberg’s projects</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
