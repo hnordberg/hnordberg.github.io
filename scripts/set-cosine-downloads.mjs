@@ -16,7 +16,8 @@ const { assets } = await response.json();
 const releases = `https://github.com/${repo}/releases`;
 const installers = [
   { id: 'windows', label: 'Windows', name: `CosineAudio-${version}-Windows-x64-Setup.exe` },
-  { id: 'macos', label: 'macOS', name: `CosineAudio-${version}-macOS-arm64.dmg` },
+  { id: 'macos-arm64', label: 'Macs with Apple silicon', name: `CosineAudio-${version}-macOS-arm64.dmg` },
+  { id: 'macos-x86_64', label: 'Macs with an Intel processor', name: `CosineAudio-${version}-macOS-x86_64.dmg` },
   { id: 'linux', label: 'Linux', name: `cosine-audio_${version}_amd64.deb` },
 ];
 
@@ -46,4 +47,4 @@ updateMarkup(/(<p class="release-status" data-release-status>)[\s\S]*?<\/p>/g,
   `$1Version ${version} &middot; <a href="${releases}/tag/${tag}">Release notes</a></p>`);
 
 await writeFile(page, html, 'utf8');
-console.log(`Updated all three Cosine Audio installer links for ${tag}.`);
+console.log(`Updated all ${installers.length} Cosine Audio installer links for ${tag}.`);
